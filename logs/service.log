@@ -1,0 +1,57 @@
+2026-03-08 19:58:03,148 [SERVICE] Servicio iniciado
+2026-03-08 19:58:08,149 [SERVICE] Servicio funcionando correctamente
+2026-03-08 19:58:13,150 [SERVICE] Servicio funcionando correctamente
+2026-03-08 19:58:18,150 [SERVICE] Servicio funcionando correctamente
+2026-03-08 19:58:20,236 [SERVICE] Servicio iniciado
+2026-03-08 19:58:23,150 [SERVICE] Servicio funcionando correctamente
+2026-03-08 19:58:25,237 [SERVICE] Servicio funcionando correctamente
+2026-03-08 19:58:28,151 [SERVICE] Servicio funcionando correctamente
+2026-03-08 19:58:30,238 [SERVICE] Servicio funcionando correctamente
+2026-03-08 19:58:33,152 [SERVICE] Crash simulado del servicio
+2026-03-08 19:58:35,238 [SERVICE] Crash simulado del servicio
+2026-03-08 19:58:36,157 [SERVICE] Servicio iniciado
+2026-03-08 19:58:41,158 [SERVICE] Servicio funcionando correctamente
+2026-03-08 19:58:46,159 [SERVICE] Crash simulado del servicio
+2026-03-08 19:58:48,164 [SERVICE] Servicio iniciado
+2026-03-08 19:58:53,165 [SERVICE] Crash simulado del servicio
+2026-03-08 19:58:54,176 [SERVICE] Servicio iniciado
+2026-03-08 19:58:59,178 [SERVICE] Crash simulado del servicio
+2026-03-08 19:59:00,178 [SERVICE] Servicio iniciado
+2026-03-08 20:16:07,718 [SERVICE] Servicio iniciado. Contador recuperado: 0
+2026-03-08 20:16:08,719 [SERVICE] Iteración: 1
+2026-03-08 20:16:09,720 [SERVICE] Iteración: 2
+2026-03-08 20:16:10,720 [SERVICE] Iteración: 3
+2026-03-08 20:16:11,721 [SERVICE] Iteración: 4
+2026-03-08 20:16:12,722 [SERVICE] Iteración: 5
+2026-03-08 20:16:12,722 [SERVICE] Checkpoint guardado en: 5
+2026-03-08 20:16:12,798 [SERVICE] Servicio iniciado. Contador recuperado: 5
+2026-03-08 20:16:13,723 [SERVICE] Iteración: 6
+2026-03-08 20:16:13,723 [SERVICE] Crash simulado del servicio
+2026-03-08 20:16:13,799 [SERVICE] Iteración: 6
+2026-03-08 20:16:13,799 [SERVICE] Crash simulado del servicio
+2026-03-08 20:16:16,713 [SERVICE] Servicio iniciado. Contador recuperado: 5
+2026-03-08 20:16:17,714 [SERVICE] Iteración: 6
+2026-03-08 20:16:18,714 [SERVICE] Iteración: 7
+2026-03-08 20:16:19,715 [SERVICE] Iteración: 8
+2026-03-08 20:16:20,715 [SERVICE] Iteración: 9
+2026-03-08 20:16:21,716 [SERVICE] Iteración: 10
+2026-03-08 20:16:21,716 [SERVICE] Crash simulado del servicio
+2026-03-08 20:16:22,721 [SERVICE] Servicio iniciado. Contador recuperado: 5
+2026-03-08 20:16:23,722 [SERVICE] Iteración: 6
+2026-03-08 20:16:24,723 [SERVICE] Iteración: 7
+2026-03-08 20:16:25,724 [SERVICE] Iteración: 8
+2026-03-08 20:16:26,724 [SERVICE] Iteración: 9
+2026-03-08 20:16:27,725 [SERVICE] Iteración: 10
+2026-03-08 20:16:27,726 [SERVICE] Checkpoint guardado en: 10
+2026-03-08 20:16:28,727 [SERVICE] Iteración: 11
+2026-03-08 20:16:29,729 [SERVICE] Iteración: 12
+2026-03-08 20:16:30,729 [SERVICE] Iteración: 13
+2026-03-08 20:16:30,729 [SERVICE] Crash simulado del servicio
+2026-03-08 20:16:31,726 [SERVICE] Servicio iniciado. Contador recuperado: 10
+2026-03-08 20:16:32,727 [SERVICE] Iteración: 11
+2026-03-08 20:16:33,728 [SERVICE] Iteración: 12
+2026-03-08 20:16:34,728 [SERVICE] Iteración: 13
+2026-03-08 20:16:35,729 [SERVICE] Iteración: 14
+2026-03-08 20:16:36,729 [SERVICE] Iteración: 15
+2026-03-08 20:16:36,730 [SERVICE] Checkpoint guardado en: 15
+2026-03-08 20:16:36,822 [SERVICE] Servicio detenido correctamente
